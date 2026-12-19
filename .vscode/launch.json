@@ -1,0 +1,29 @@
+﻿{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug (pyOCD / DAPLink)",
+      "type": "cortex-debug",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/Debug/cw32l012_foc.elf",
+      "servertype": "pyocd",
+      "serverpath": "C:/Python314/Scripts/pyocd.exe",
+      "targetId": "cw32l012c8",
+      "cmsisPack": "${workspaceFolder}/pack/WHXY.CW32L012_DFP.1.0.2.pack",
+      "device": "CW32L012C8",
+      "interface": "swd",
+      "svdFile": "${workspaceFolder}/pack/SVD/CW32L012.svd",
+      "gdbPath": "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.2 rel1/bin/arm-none-eabi-gdb.exe",
+      "runToEntryPoint": "main",
+      "overrideGDBServerStartedRegex": "GDB server listening on port",
+      "serverArgs": [
+        "-O",
+        "connect_mode=halt",
+        "-O",
+        "frequency=1000000"
+      ]
+    }
+  ]
+}
+

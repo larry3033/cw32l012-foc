@@ -1,0 +1,8 @@
+# Build outputs and local scratch files
+/build/
+*.py[cod]
+__pycache__/
+
+# Local editor / OS clutter
+.DS_Store
+Thumbs.db

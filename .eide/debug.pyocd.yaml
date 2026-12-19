@@ -1,0 +1,8 @@
+﻿pack:
+  - pack/WHXY.CW32L012_DFP.1.0.2.pack
+frequency: 1000000
+connect_mode: halt
+target_override: cw32l012c8
+
+
+
